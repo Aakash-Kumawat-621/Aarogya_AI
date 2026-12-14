@@ -84,5 +84,6 @@ uvicorn app.main:app --reload --port 8000
 - `POST /api/v1/feedback` — Submit feedback
 
 ---
-
+## ⚠️ Disclaimer
+For learning and demo purposes only. It is not medical advice. Please consult a doctor.
 *This project is for educational/portfolio purposes. Always consult a qualified medical professional for real health concerns.*
