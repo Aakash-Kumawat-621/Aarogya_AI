@@ -1,4 +1,5 @@
 # Aarogya AI 🏥
+Website:- [Aarogya AI](https://aarogya-ai-one.vercel.app/home)
 
 > **आरोग्य** (Aarogya) — Sanskrit for *health*
 
